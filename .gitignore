@@ -9,3 +9,17 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+
+
+src/extracao_polotrial/.ipynb/avaliação_investigadores.ipynb
+src/extracao_polotrial/.ipynb/avaliacao_pi - Copia.ipynb
+
+src/parquet
+
+
+src/extracao_polotrial/.ipynb/figuras_html
+src/extracao_polotrial/.ipynb/figuras_png
+src/extracao_polotrial/.ipynb/tabelas_excel
+src/extracao_polotrial/.ipynb/slide4_slopegraph_conversao.png
+
